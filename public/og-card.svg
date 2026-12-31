@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#14123b"/>
+  <circle cx="1050" cy="85" r="75" fill="#ffd23f"/>
+  <path d="M0 570 360 170l180 205L710 105l490 465v60H0Z" fill="#ff4f81" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+  <path d="m525 570 185-465 240 465Z" fill="#ffd23f" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+  <text x="70" y="120" fill="#ffd23f" font-family="Arial,sans-serif" font-size="34" font-weight="700">NEW YEAR. NEW YOU?</text>
+  <text x="70" y="205" fill="#fff" font-family="Arial,sans-serif" font-size="62" font-weight="900">HOW UNIQUE IS YOUR</text>
+  <text x="70" y="280" fill="#fff" font-family="Arial,sans-serif" font-size="62" font-weight="900">2027 RESOLUTION?</text>
+  <text x="70" y="355" fill="#ffd23f" font-family="Arial,sans-serif" font-size="30" font-weight="700">Find your place on the mountain of ambition.</text>
+</svg>
